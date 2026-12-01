@@ -1,0 +1,11 @@
+{
+  "_comment": "What the technician's note says, as data. Matched by job title, not id. Later an LLM will extract this from the note.",
+  "jobs": [
+    {
+      "match_title": "Preventive maintenance – Assembly Line 1 main drive",
+      "may_move_earlier_if_line_free": true,
+      "max_slip_working_days": 5,
+      "source": "technician's note: should not slip by more than one week"
+    }
+  ]
+}
