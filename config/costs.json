@@ -1,0 +1,10 @@
+{
+  "_comment": "Amounts in the company currency. Read by agents/ and mediator.py; never hard-coded.",
+  "lateness_per_working_day_by_class": {
+    "Class A": 200,
+    "Class C": 50
+  },
+  "replanning_per_slipped_order": 150,
+  "maintenance_earlier_if_line_free": 0,
+  "maintenance_later_within_limit": 0
+}

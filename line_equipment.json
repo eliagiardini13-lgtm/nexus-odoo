@@ -1,0 +1,8 @@
+{
+  "_comment": "Odoo Community 19 has no native equipment-to-work-center link (mrp_maintenance is not in this image). This file links them by name.",
+  "lines": {
+    "Assembly Line 1": {
+      "equipment": ["Assembly Line 1 main drive"]
+    }
+  }
+}

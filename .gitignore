@@ -1,0 +1,38 @@
+# Secrets: every .env file except the placeholder example
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Docker volumes and local database files
+db-data/
+odoo-data/
+pgdata/
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+
+# Local run data written by the scripts
+decisions/record.jsonl
+revised_arrivals.json

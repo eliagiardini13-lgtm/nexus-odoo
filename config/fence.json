@@ -1,0 +1,41 @@
+{
+  "_comment": "Read by fence.py and nexus.py. sigma0 = automatic, sigma1 = needs approval, sigma2 = blocked.",
+  "auto": {
+    "level": "sigma0",
+    "action_kinds": ["note", "alert"]
+  },
+  "department_approval": {
+    "level": "sigma1",
+    "applies_to": "any change to another department's plan",
+    "approver": "owner of the record"
+  },
+  "manager_approval": {
+    "level": "sigma1",
+    "approver": "manager",
+    "when_effects": ["customer_date_change"],
+    "max_spend_per_decision": 500
+  },
+  "blocked": {
+    "level": "sigma2",
+    "when_effects": ["maintenance_beyond_limit"],
+    "action_kinds": ["cancel_order"]
+  },
+  "narrow_margin": {
+    "max_relative_gap": 0.20,
+    "approver": "manager"
+  },
+  "reversal": {
+    "lookback_working_days": 10,
+    "approver": "manager"
+  },
+  "noise_threshold": {
+    "max_shift_working_days": 5,
+    "unless_an_order_is_late": true
+  },
+  "record_owners": {
+    "purchase_order": "purchasing",
+    "production_order": "production",
+    "sales_order": "production",
+    "maintenance_job": "maintenance"
+  }
+}
